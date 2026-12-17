@@ -1,0 +1,18 @@
+# Large embeddings & generated model artifacts
+glove.twitter.27B.100d.txt
+*.pkl
+
+# Jupyter & OS metadata
+.ipynb_checkpoints/
+.DS_Store
+*:Zone.Identifier
+__pycache__/
+
+# Intermediate / draft notebooks & course docs
+EPL499 Twitter Sentiment Classification *.ipynb
+EPL499_Phase*.ipynb
+EPL499_TUNE2.ipynb
+GiorgosReadme.md
+MarinosReadme.md
+README(Ibrahim).md
+*.pdf
